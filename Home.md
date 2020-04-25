@@ -14,7 +14,7 @@ Tahapan Visualisasi yang dilakukan, yaitu :
 4. Menentukan teknik visualisasi.
 5. Menentukan layout.
 
-Dari tahapan-tahapan diatas, analisa penjualan tersebut dapat memberikan informasi mengenai :
+Setelah melakukan tahapan-tahapan diatas, analisa penjualan ini dapat memberikan beberapa informasi mengenai :
 
 1. Penjualan Berdasarkan Region
 
