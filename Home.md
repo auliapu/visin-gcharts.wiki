@@ -4,7 +4,17 @@
 
 Oleh : Aulia Putri Utami (1700016113)
 
-Dari materi yang telah disampaikan, hal yang telah diperoleh selama mengerjakan projek adalah dapat mengetahui bagaimana cara membuat laporan analisa dari data berbetuk JSON menjadi bentuk diagram menggunakan Google Chart dan Codeigniter. Dari analisa penjualan tersebut dapat memberikan informasi mengenai :
+Dari materi yang telah disampaikan, hal yang telah diperoleh selama mengerjakan projek adalah dapat mengetahui bagaimana cara membuat laporan analisa dari data berbetuk JSON menjadi bentuk diagram sehingga dapat memudahkan penggguna untuk melihat, menjelajahi, dan memahami sejumlah informasi dari data penjualan tersebut. Framework yang digunakan pada projek ini adalah Codeigniter versi 3, Uikit versi 3, dan Google Charts untuk visual data menjadi diagram. Untuk menjalankan projek visualisasi data menggunakan XAMPP versi terbaru sehingga dapat dijalankan melalui localhost. 
+
+Tahapan Visualisasi yang dilakukan, yaitu :
+
+1. Menentukan data row yang akan diolah.
+2. Menyusun problem statement.
+3. Membuat data tabel dalam format cross tabulation.
+4. Menentukan teknik visualisasi.
+5. Menentukan layout.
+
+Dari tahapan-tahapan diatas, analisa penjualan tersebut dapat memberikan informasi mengenai :
 
 1. Penjualan Berdasarkan Region
 
